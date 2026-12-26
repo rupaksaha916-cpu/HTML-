@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pollution Project</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{font-family:Arial; background:#e8f5e9; margin:0; padding:0; text-align:center;}
+.header{background:#2e7d32; color:white; padding:25px 15px;}
+.header h1{margin:0; font-size:28px;}
+.box{background:white; margin:15px; padding:20px; border-radius:15px; text-align:left; box-shadow:0 2px 8px rgba(0,0,0,0.1);}
+h2{color:#2e7d32; border-bottom:2px solid #2e7d32; padding-bottom:5px;}
+img{width:100%; border-radius:12px; margin:10px 0;}
+button{background:#1565c0; color:white; border:none; padding:13px; font-size:17px; border-radius:10px; margin:6px 0; width:100%;}
+.small-btn{background:#e8f5e9; color:#2e7d32; border:1px solid #2e7d32; font-size:15px; padding:10px;}
+.page{display:none;} .page.active{display:block;}
+.home-btn{background:#2e7d32;}
+.footer{background:#333; color:white; padding:15px; font-size:14px; margin-top:10px;}
+ul{line-height:26px;}
+</style>
+</head>
+<body>
+
+<!-- HOME PAGE - SUDHU SUCHIPOTRA -->
+<div id="home" class="page active">
+<div class="header">
+<h1>🌍 POLLUTION PROJECT 🌍</h1>
+<p><b>Name:</b> Your Name<br><b>Class:</b> Your Class<br><b>School:</b> Your School Name</p>
+</div>
+<div class="box">
+<h2>Table of Contents</h2>
+<p>Tap on any topic 👇</p>
+<button onclick="show('air')">1. Air Pollution 💨</button>
+<button onclick="show('water')">2. Water Pollution 💧</button>
+<button onclick="show('sound')">3. Sound Pollution 🔊</button>
+<button onclick="show('soil')">4. Soil Pollution 🌱</button>
+<button onclick="show('thanks')">5. Acknowledgement 🙏</button>
+</div>
+</div>
+
+<!-- 1. AIR POLLUTION -->
+<div id="air" class="page">
+<div class="box">
+<h2>1. Air Pollution</h2>
+<img src="https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?w=800">
+<p><b>Definition:</b><br>When harmful smoke, dust and gases mix with fresh air, it is called Air Pollution.</p>
+<p><b>Causes:</b></p>
+<ul><li>Smoke from cars and buses</li><li>Smoke from factories</li><li>Cutting down trees</li><li>Burning crackers and garbage</li></ul>
+<p><b>Effects:</b></p>
+<ul><li>Causes cough, asthma and breathing problems</li><li>Damages lungs and eyes</li><li>Causes global warming</li></ul>
+<p><b>Prevention:</b></p>
+<ul><li>Plant more trees</li><li>Use cycle and public transport</li><li>Do not burn crackers</li></ul>
+</div>
+<div class="box">
+<h2>Table of Contents</h2>
+<button class="small-btn" onclick="show('air')">1. Air Pollution</button>
+<button class="small-btn" onclick="show('water')">2. Water Pollution</button>
+<button class="small-btn" onclick="show('sound')">3. Sound Pollution</button>
+<button class="small-btn" onclick="show('soil')">4. Soil Pollution</button>
+<button class="small-btn" onclick="show('thanks')">5. Acknowledgement</button>
+<button class="home-btn" onclick="show('home')">⬅ Back to Home</button>
+</div>
+</div>
+
+<!-- 2. WATER POLLUTION -->
+<div id="water" class="page">
+<div class="box">
+<h2>2. Water Pollution</h2>
+<img src="https://images.unsplash.com/photo-1618477247222-acbdb0e159b3?w=800">
+<p><b>Definition:</b><br>When dirty water, plastic and chemicals mix with clean water of rivers and ponds, it is called Water Pollution.</p>
+<p><b>Causes:</b></p>
+<ul><li>Throwing plastic in rivers</li><li>Factory waste in water</li><li>Washing clothes in ponds</li><li>Using chemical fertilizers</li></ul>
+<p><b>Effects:</b></p>
+<ul><li>Causes diarrhoea and stomach diseases</li><li>Fish and water animals die</li><li>Drinking water becomes unsafe</li></ul>
+<p><b>Prevention:</b></p>
+<ul><li>Do not throw plastic in water</li><li>Do not waste water</li><li>Keep rivers clean</li></ul>
+</div>
+<div class="box">
+<h2>Table of Contents</h2>
+<button class="small-btn" onclick="show('air')">1. Air Pollution</button>
+<button class="small-btn" onclick="show('water')">2. Water Pollution</button>
+<button class="small-btn" onclick="show('sound')">3. Sound Pollution</button>
+<button class="small-btn" onclick="show('soil')">4. Soil Pollution</button>
+<button class="small-btn" onclick="show('thanks')">5. Acknowledgement</button>
+<button class="home-btn" onclick="show('home')">⬅ Back to Home</button>
+</div>
+</div>
+
+<!-- 3. SOUND POLLUTION -->
+<div id="sound" class="page">
+<div class="box">
+<h2>3. Sound Pollution</h2>
+<img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800">
+<p><b>Definition:</b><br>When loud and unpleasant sound disturbs us, it is called Sound Pollution or Noise Pollution.</p>
+<p><b>Causes:</b></p>
+<ul><li>Horn of cars and bikes</li><li>Loudspeaker and DJ sound</li><li>Bursting crackers</li><li>Sound of machines in factories</li></ul>
+<p><b>Effects:</b></p>
+<ul><li>Damages our ears</li><li>Causes headache and tension</li><li>Disturbs study and sleep</li></ul>
+<p><b>Prevention:</b></p>
+<ul><li>Do not blow horn unnecessarily</li><li>Play music at low volume</li><li>Do not burst crackers</li></ul>
+</div>
+<div class="box">
+<h2>Table of Contents</h2>
+<button class="small-btn" onclick="show('air')">1. Air Pollution</button>
+<button class="small-btn" onclick="show('water')">2. Water Pollution</button>
+<button class="small-btn" onclick="show('sound')">3. Sound Pollution</button>
+<button class="small-btn" onclick="show('soil')">4. Soil Pollution</button>
+<button class="small-btn" onclick="show('thanks')">5. Acknowledgement</button>
+<button class="home-btn" onclick="show('home')">⬅ Back to Home</button>
+</div>
+</div>
+
+<!-- 4. SOIL POLLUTION -->
+<div id="soil" class="page">
+<div class="box">
+<h2>4. Soil Pollution</h2>
+<img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800">
+<p><b>Definition:</b><br>When harmful chemicals, plastic and garbage mix with soil and make it dirty, it is called Soil Pollution.</p>
+<p><b>Causes:</b></p>
+<ul><li>Throwing plastic and garbage on land</li><li>Using too much chemical fertilizer</li><li>Factory waste on soil</li><li>Throwing polythene bags</li></ul>
+<p><b>Effects:</b></p>
+<ul><li>Plants cannot grow well</li><li>Food becomes poisonous</li><li>Soil loses its fertility</li></ul>
+<p><b>Prevention:</b></p>
+<ul><li>Do not throw plastic on land</li><li>Use organic manure</li><li>Keep our surroundings clean</li></ul>
+</div>
+<div class="box">
+<h2>Table of Contents</h2>
+<button class="small-btn" onclick="show('air')">1. Air Pollution</button>
+<button class="small-btn" onclick="show('water')">2. Water Pollution</button>
+<button class="small-btn" onclick="show('sound')">3. Sound Pollution</button>
+<button class="small-btn" onclick="show('soil')">4. Soil Pollution</button>
+<button class="small-btn" onclick="show('thanks')">5. Acknowledgement</button>
+<button class="home-btn" onclick="show('home')">⬅ Back to Home</button>
+</div>
+</div>
+
+<!-- 5. ACKNOWLEDGEMENT -->
+<div id="thanks" class="page">
+<div class="box">
+<h2>5. Acknowledgement</h2>
+<img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800">
+<p>I would like to express my sincere thanks to my respected teachers, my parents and my friends for their guidance and support in completing this project.</p>
+<p>Without their help, this project on Pollution would not have been possible. I have learnt a lot about our environment and how to protect it.</p>
+<p>I also thank my school for giving me this opportunity to make this project.</p>
+<p style="text-align:center; font-size:20px;"><b>🌱 Thank You 🌱</b></p>
+</div>
+<div class="box">
+<h2>Table of Contents</h2>
+<button class="small-btn" onclick="show('air')">1. Air Pollution</button>
+<button class="small-btn" onclick="show('water')">2. Water Pollution</button>
+<button class="small-btn" onclick="show('sound')">3. Sound Pollution</button>
+<button class="small-btn" onclick="show('soil')">4. Soil Pollution</button>
+<button class="small-btn" onclick="show('thanks')">5. Acknowledgement</button>
+<button class="home-btn" onclick="show('home')">⬅ Back to Home</button>
+</div>
+</div>
+
+<div class="footer">Made By | Your Name | Pollution Project</div>
+
+<script>
+function show(id){
+  var pages = document.querySelectorAll('.page');
+  for(var i=0; i<pages.length; i++){ pages[i].classList.remove('active'); }
+  document.getElementById(id).classList.add('active');
+  window.scrollTo(0,0);
+}
+</script>
+
+</body>
+</html>
